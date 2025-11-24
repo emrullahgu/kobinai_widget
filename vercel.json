@@ -1,0 +1,13 @@
+{
+  "version": "0.1.0",
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "outputDirectory": ".next",
+  "framework": "nextjs",
+  "functions": {
+    "api/**": {
+      "memory": 512,
+      "maxDuration": 60
+    }
+  }
+}

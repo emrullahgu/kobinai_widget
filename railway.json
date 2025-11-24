@@ -1,0 +1,13 @@
+{
+  "name": "ai-chatbot",
+  "description": "Professional AI Chatbot Application",
+  "buildCommand": "npm run build",
+  "startCommand": "npm start",
+  "envs": [
+    {
+      "key": "HUGGINGFACE_API_KEY",
+      "description": "API key from Hugging Face",
+      "value": "enter_your_api_key_here"
+    }
+  ]
+}
